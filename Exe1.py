@@ -1,0 +1,14 @@
+a=int(input("enter your value:"))
+b=int(input("enter your value:"))
+c=a+b
+print("a add b = ",c)
+d=a-b
+print("a sub b = ",d)
+e=a*b
+print("a multi b = ",e)
+f=a/b
+print("a div b = ",f)
+g=a**b
+print("a power b = ",g)
+h=a%b
+print("a modulo b = ",h)
